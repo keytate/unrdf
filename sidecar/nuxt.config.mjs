@@ -60,7 +60,7 @@ export default defineNuxtConfig({
         requestCert: process.env.MTLS_REQUIRE_CLIENT_CERT === 'true',
         rejectUnauthorized: process.env.MTLS_REQUIRE_CLIENT_CERT === 'true',
         // Perfect Forward Secrecy
-        ecdhCurve: 'prime256v1:secp384r1:secp521r1',
+        ecdhCurve: 'SecP256r1MLKEM768:prime256v1:secp384r1:secp521r1',
         // Session resumption disabled for security
         sessionTimeout: 0,
         ticketKeys: false
